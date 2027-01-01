@@ -1,0 +1,7 @@
+Spectral stability of the Hodgkin-Huxley travelling pulse
+Copyright 2027 Cyrus White (whiteshade15)
+
+No third-party code is included. The equations and constants are those of
+A. L. Hodgkin and A. F. Huxley (1952). The programs call FLINT/Arb and
+python-flint, which are separate works under their own licences.
+The proof and the programs were produced with an AI assistant (Claude, by Anthropic).
